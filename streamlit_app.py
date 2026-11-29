@@ -1,7 +1,8 @@
+import os
 import requests
 import streamlit as st
 
-API_URL = "http://127.0.0.1:8000"
+API_URL = os.getenv("API_URL", "http://127.0.0.1:8000").rstrip("/")
 st.set_page_config(page_title="AI Customer Support Copilot", page_icon="🤖")
 st.title("🤖 AI Customer Support Copilot")
 st.caption("Ask a question about the demo support knowledge base.")
@@ -43,6 +44,6 @@ if question:
                         st.write(f"- {source['title']} (score: {source['score']})")
                 st.session_state.messages.append({"role":"assistant","content":result["answer"],"sources":result.get("sources",[])})
             except requests.RequestException as exc:
-                error = f"API unavailable. Start it with uvicorn api.main:app --reload. Details: {exc}"
+                error = f"API unavailable at {API_URL}. Check that the API service is running. Details: {exc}"
                 st.error(error)
                 st.session_state.messages.append({"role":"assistant","content":error})
