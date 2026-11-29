@@ -1,0 +1,5 @@
+__pycache__/
+.venv/
+warehouse/*.db
+outputs/*.csv
+outputs/*.json
