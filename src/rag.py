@@ -8,7 +8,7 @@ from src.config import EMBEDDING_MODEL, KNOWLEDGE_BASE_PATH, TOP_K
 
 def load_articles(path=KNOWLEDGE_BASE_PATH):
     text = Path(path).read_text(encoding="utf-8")
-    sections = re.split(r"(?m)^##\\s+", text)
+    sections = re.split(r"(?m)^##\s+", text)
     articles = []
     for section in sections:
         lines = section.strip().splitlines()
