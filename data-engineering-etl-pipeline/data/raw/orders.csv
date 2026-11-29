@@ -1,0 +1,18 @@
+order_id,order_date,customer_id,customer_name,region,product_id,product_name,category,quantity,unit_price
+O1001,2025-01-04,C001,Asha Rao,South,P01,Wireless Mouse,Accessories,2,599.00
+O1002,2025-01-05,C002,Rahul Nair,West,P02,Keyboard,Accessories,1,1299.00
+O1003,2025-01-07,C003,Meera Shah,North,P03,Monitor,Electronics,1,8999.00
+O1004,2025-01-08,C001,Asha Rao,South,P04,USB-C Hub,Accessories,1,1899.00
+O1005,2025-02-02,C004,Arjun Reddy,South,P05,Laptop Stand,Office,2,1499.00
+O1006,2025-02-10,C005,Sana Khan,East,P06,Webcam,Electronics,1,2499.00
+O1007,2025-02-14,C002,Rahul Nair,West,P01,Wireless Mouse,Accessories,3,599.00
+O1008,2025-03-03,C006,Dev Patel,West,P07,SSD 1TB,Electronics,1,6499.00
+O1009,2025-03-09,C003,Meera Shah,North,P02,Keyboard,Accessories,2,1299.00
+O1010,2025-03-12,C007,Isha Das,East,P08,Desk Lamp,Office,2,899.00
+O1011,2025-03-15,C008,Kiran Kumar,South,P03,Monitor,Electronics,1,8999.00
+O1012,2025-03-18,C004,Arjun Reddy,South,P06,Webcam,Electronics,1,2499.00
+O1013,2025-03-18,C004,Arjun Reddy,South,P06,Webcam,Electronics,1,2499.00
+O1014,2025-03-20,C009,Noor Ali,North,P04,USB-C Hub,Accessories,2,1899.00
+O1015,2025-03-22,C010,Anil Bose,East,P05,Laptop Stand,Office,1,1499.00
+O1016,2025-03-25,C011,Priya Sen,West,P07,SSD 1TB,Electronics,0,6499.00
+O1017,2025-03-27,C012,Sam Lee,North,P08,Desk Lamp,Office,1,899.00
